@@ -1,6 +1,6 @@
 use std::collections::HashMap;
 
-pub fn run_day1(input: String) {
+pub fn run_day1(input: &str) {
     let mut count_map: HashMap<u32, usize> = HashMap::new();
 
     count_ids(&input, &mut count_map);
@@ -19,7 +19,7 @@ pub fn run_day1(input: String) {
     println!("Task 2 result: {}", id_prods[1]);
 }
 
-fn count_ids(input: &String, count_map: &mut HashMap<u32, usize>) {
+fn count_ids(input: &str, count_map: &mut HashMap<u32, usize>) {
     for line in input.lines() {
         *count_map.entry(line.parse().unwrap()).or_insert(0) += 1;
     }

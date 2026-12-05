@@ -1,4 +1,4 @@
-pub fn run_day3(input: String) {
+pub fn run_day3(input: &str) {
     let grid: Vec<Vec<char>> = input
         .lines()
         .map(|row| row

@@ -1,4 +1,4 @@
-pub fn run_day2(input: String) {
+pub fn run_day2(input: &str) {
     let pattern: &str = "roygbv";
 
     // map the input to pattern indices directly
