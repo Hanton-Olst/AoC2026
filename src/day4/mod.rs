@@ -26,6 +26,7 @@ fn get_num_instructions(input: &str) -> usize {
                         .skip(offset)
                         .step_by(i)
                         .all(|&c| {
+                            // wildcard '?' being an automatic match
                             c == '?' || *expected.get_or_insert(c) == c 
                         })});
 
